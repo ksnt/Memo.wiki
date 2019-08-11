@@ -16,17 +16,17 @@ Welcome to the Memo wiki!
 
 [GCP]()
 
-[Tools]()
+[Tools](https://github.com/ksnt/Memo/wiki/Tools)
 
 ### 学習 
 
 [Online Lectures]()
 
-[Languages]()
+[Languages](https://github.com/ksnt/Memo/wiki/Languages)
 
 ### 研究
 
-[Conferences]()
+[Conferences](https://github.com/ksnt/Memo/wiki/Conferences)
 
 ### その他
 
