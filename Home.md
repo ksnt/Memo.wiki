@@ -16,6 +16,8 @@ Welcome to the Memo wiki!
 
 [GCP]()
 
+[Data Science]()
+
 [Tools](https://github.com/ksnt/Memo/wiki/Tools)
 
 ### 学習 
