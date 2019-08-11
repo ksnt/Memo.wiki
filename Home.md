@@ -24,7 +24,7 @@ Welcome to the Memo wiki!
 
 ### 学習 
 
-[Online Lectures]()
+[Online Lectures](https://github.com/ksnt/Memo/wiki/Online-Lectures)
 
 [Languages](https://github.com/ksnt/Memo/wiki/Languages)
 
@@ -34,7 +34,7 @@ Welcome to the Memo wiki!
 
 ### その他
 
-[Projects]()
+[Projects](https://github.com/ksnt/Memo/wiki/Projects)
 
 
 
