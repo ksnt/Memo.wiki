@@ -14,6 +14,8 @@ Welcome to the Memo wiki!
 
 [Git/GitHub](https://github.com/ksnt/Memo/wiki/Git-GitHub) 
 
+[GCP]()
+
 [Tools]()
 
 ### 学習 
