@@ -1,6 +1,6 @@
 [日本語]()
 
-[English]()
+[English](https://github.com/ksnt/Memo/wiki/English)
 
 [French]()
 
