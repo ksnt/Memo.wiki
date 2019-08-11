@@ -18,7 +18,7 @@ Welcome to the Memo wiki!
 
 ### 学習 
 
-[Lectures]()
+[Online Lectures]()
 
 [Languages]()
 
