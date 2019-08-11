@@ -10,7 +10,7 @@ Welcome to the Memo wiki!
 
 [Hadoop]()
 
-[InfluxDB]()
+[InfluxDB](https://github.com/ksnt/Memo/wiki/InfluxDB)
 
 [Git/GitHub](https://github.com/ksnt/Memo/wiki/Git-GitHub) 
 
