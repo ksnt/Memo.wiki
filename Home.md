@@ -6,9 +6,9 @@ Welcome to the Memo wiki!
 
 [Meteor](https://github.com/ksnt/Memo/wiki/Meteor)  
 
-[Apache Spark]()
+[Apache Spark](https://github.com/ksnt/Memo/wiki/Apache-Spark)
 
-[Hadoop]()
+[Hadoop](https://github.com/ksnt/Memo/wiki/Hadoop)
 
 [InfluxDB](https://github.com/ksnt/Memo/wiki/InfluxDB)
 
