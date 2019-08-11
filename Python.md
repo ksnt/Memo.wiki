@@ -1,5 +1,5 @@
 
-[collectionsモジュール]()
+[君はcollectionsモジュールを知っているか (Speaker Deck)](https://speakerdeck.com/ksnt/jun-hacollectionsmoziyuruwozhi-tuteiruka)
 
 [パッケージの開発方法](https://github.com/ksnt/Memo/blob/master/how_to_develop_python_packages.md)
 
