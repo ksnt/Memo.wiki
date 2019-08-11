@@ -16,7 +16,7 @@ Welcome to the Memo wiki!
 
 [GCP]()
 
-[Data Science]()
+[Data Science](https://github.com/ksnt/Memo/wiki/Data-Science)
 
 [Tools](https://github.com/ksnt/Memo/wiki/Tools)
 
