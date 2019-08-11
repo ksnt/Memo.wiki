@@ -2,7 +2,7 @@ Welcome to the Memo wiki!
 
 ### プログラミング/コンピュータ
 
-[Python]()  
+[Python](https://github.com/ksnt/Memo/wiki/Python)  
 
 [Meteor]()  
 
