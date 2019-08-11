@@ -4,7 +4,7 @@ Welcome to the Memo wiki!
 
 [Python](https://github.com/ksnt/Memo/wiki/Python)  
 
-[Meteor]()  
+[Meteor](https://github.com/ksnt/Memo/wiki/Meteor)  
 
 [Apache Spark]()
 
