@@ -1,0 +1,1 @@
+[クラウドでGPUを使うときの選択肢](https://github.com/ksnt/Memo/blob/master/use_of_GPU.md)
