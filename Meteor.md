@@ -1,0 +1,1 @@
+[How to deploy Meteor application through Heroku](https://github.com/ksnt/Memo/blob/master/how_to_deploy_meteor_heroku.md)
