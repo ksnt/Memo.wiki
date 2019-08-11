@@ -14,11 +14,17 @@ Welcome to the Memo wiki!
 
 [Git/GitHub](https://github.com/ksnt/Memo/wiki/Git-GitHub) 
 
-[Visualization Tools]()
+[Tools]()
 
 ### 学習 
 
-[Learning]()
+[Lectures]()
+
+[Languages]()
+
+### 研究
+
+[Conferences]()
 
 ### その他
 
