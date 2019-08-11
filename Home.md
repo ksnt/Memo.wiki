@@ -14,7 +14,9 @@ Welcome to the Memo wiki!
 
 [Git/GitHub](https://github.com/ksnt/Memo/wiki/Git-GitHub) 
 
-[GCP]()
+[GCP](https://github.com/ksnt/Memo/wiki/GCP)
+
+[GPU](https://github.com/ksnt/Memo/wiki/GPU)
 
 [Data Science](https://github.com/ksnt/Memo/wiki/Data-Science)
 
