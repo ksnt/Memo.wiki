@@ -6,6 +6,8 @@ Welcome to the Memo wiki!
 
 [Meteor](https://github.com/ksnt/Memo/wiki/Meteor)  
 
+[Next.js]()
+
 [Apache Spark](https://github.com/ksnt/Memo/wiki/Apache-Spark)
 
 [Hadoop](https://github.com/ksnt/Memo/wiki/Hadoop)
